@@ -31,7 +31,7 @@ China and the Global South Project Podcast:
 [China and the Hidden Politics of Global Aid](https://chinaglobalsouth.com/podcasts/china-global-development-finance-politics/)
 
 ## Book Reviews
-[_China Report_](https://journals.sagepub.com/doi/10.1177/00094455261446297)
+[_China Report_](https://journals.sagepub.com/doi/10.1177/00094455261446297),[_Pacific Affairs_](https://www.tandfonline.com/doi/abs/10.1080/0030851X.2026.2775803)
 
 ## Confirmed Book Talks
 
