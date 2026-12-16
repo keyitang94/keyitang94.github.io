@@ -37,7 +37,7 @@ Progress, or Profit?" With Sarah Sklar and Min Ye.
     
 2025. "Who Gets the Jobs? Political Favoritism in Subnational FDI across Africa." With Solomon Owusu and Gideon Ndubuisi. (Presented at APSA 2026)
 
-2026. "Financing for Votes: Electoral Incentives and Creditor Choice in Public Investment." With Alicia Chen. (Presented at HKU Infrastructure Conference 2026， MESS 2026)
+2026. "Financing for Votes: Electoral Incentives and Creditor Choice in Public Investment." With Alicia Chen. (Presented at HKU Infrastructure Conference 2026, MESS 2026)
 
 Permanent Working Paper:
 
