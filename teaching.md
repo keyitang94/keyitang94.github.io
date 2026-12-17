@@ -4,8 +4,8 @@ title: "Teaching"
 ---
 
 At ESADE Business School  **(Instructor):**  
-- Political Economy of Development (BBA)
-- International Development (GDL, GEL, GBL)
+- Political Economy of Development (Undergraduate)
+- International Development (Undergraduate)
 - Business, Government, and Society (MBA)
 - Geopolitics and Business (Executive MBA)
 
